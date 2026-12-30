@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Meerkat: Claude Code sessions in your Mac menu bar</title>
+	<meta name="description" content="Meerkat shows every running Claude Code session in one small window, tells you which ones need you, and lets you Allow or Deny permission requests from the menu bar.">
+	<meta name="theme-color" content="#14151f">
+	<meta property="og:title" content="Meerkat">
+	<meta property="og:description" content="Keeps watch over your Claude Code sessions, from the macOS menu bar.">
+	<meta property="og:image" content="https://get-meerkat.github.io/assets/icon.png">
+	<link rel="icon" href="assets/favicon.png">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+
+	<header class="top">
+		<a class="brand" href="#top">
+			<img src="assets/favicon.png" alt="" width="28" height="28">
+			Meerkat
+		</a>
+		<nav aria-label="Main">
+			<a href="#features">Features</a>
+			<a href="#how">How it works</a>
+			<a href="#privacy">Privacy</a>
+			<a href="#install">Install</a>
+			<a class="nav-gh" href="https://github.com/kasunr89/meerkat">GitHub</a>
+		</nav>
+	</header>
+
+	<main id="main">
+		<section class="hero" id="top">
+			<img class="hero-icon" src="assets/icon.png" alt="Meerkat logo" width="144" height="144">
+			<h1>Know when Claude Code needs you.</h1>
+			<p class="lead">Meerkat keeps watch over your Claude Code sessions from the macOS menu bar. See which ones need you, and answer permission requests without switching windows.</p>
+			<div class="cta">
+				<a class="button primary" href="https://github.com/kasunr89/meerkat/releases/latest">Download for macOS</a>
+				<a class="button" href="https://github.com/kasunr89/meerkat">View on GitHub</a>
+			</div>
+			<p class="fine">Free and open source · Apple Silicon and Intel · <a href="#install">First launch steps</a></p>
+		</section>
+
+		<section class="shots" aria-label="Screenshots">
+			<figure>
+				<img src="assets/sessions.png" alt="Four sessions: needs you, working, finished and idle" width="360" height="480">
+				<figcaption>Every session, with its status</figcaption>
+			</figure>
+			<figure>
+				<img src="assets/approval.png" alt="A request from web-shop to run a Bash command, with Deny and Allow buttons" width="360" height="480">
+				<figcaption>Allow or Deny from the menu bar</figcaption>
+			</figure>
+		</section>
+
+		<section id="features">
+			<h2>Everything in one small window</h2>
+			<div class="cards">
+				<article>
+					<h3>See your sessions</h3>
+					<p>Each session gets its own colour and a meerkat face that changes with its status. Sessions that need you come first.</p>
+				</article>
+				<article>
+					<h3>Spot what is waiting</h3>
+					<p>The menu bar shows "N needs you" the moment Claude is blocked, so you never leave a session stuck behind a prompt.</p>
+				</article>
+				<article>
+					<h3>Allow or Deny</h3>
+					<p>Read the tool's full input in a card, then click. The buttons stay off for a moment after a card appears, so a stray click does nothing.</p>
+				</article>
+				<article>
+					<h3>Answer anywhere</h3>
+					<p>You can still answer in Claude as usual. Whichever comes first wins, and Meerkat withdraws its card.</p>
+				</article>
+			</div>
+
+			<h3 class="sub">Statuses</h3>
+			<ul class="statuses">
+				<li><span class="dot needs"></span><b>needs you</b> A permission request is waiting</li>
+				<li><span class="dot working"></span><b>working</b> Claude is busy on a turn</li>
+				<li><span class="dot finished"></span><b>finished</b> Claude has finished a turn</li>
+				<li><span class="dot idle"></span><b>idle</b> Open, and waiting for your next prompt</li>
+			</ul>
+		</section>
+
+		<section id="how">
+			<h2>How it works</h2>
+			<ol class="steps">
+				<li>
+					<span class="num">1</span>
+					<div>
+						<h3>Connect</h3>
+						<p>Open Meerkat from the menu bar and click <b>Connect</b>, then <b>Install</b>. This adds a small plugin to Claude Code. Meerkat never edits your <code>settings.json</code>.</p>
+					</div>
+				</li>
+				<li>
+					<span class="num">2</span>
+					<div>
+						<h3>Start a session</h3>
+						<p>Open Claude Code as usual. Sessions that were already open need a restart to load the plugin.</p>
+					</div>
+				</li>
+				<li>
+					<span class="num">3</span>
+					<div>
+						<h3>Stay in your flow</h3>
+						<p>Watch statuses change, and answer permission requests when a card appears.</p>
+					</div>
+				</li>
+			</ol>
+			<div class="pair">
+				<img src="assets/connect.png" alt="The Connect to Claude Code panel" width="300" height="400">
+				<img src="assets/install.png" alt="Confirming the plugin install" width="300" height="400">
+			</div>
+		</section>
+
+		<section id="privacy">
+			<h2>Built to be safe</h2>
+			<ul class="checks">
+				<li>Everything stays on your Mac. Meerkat listens on a local socket, not a network port.</li>
+				<li>It does not log or save your prompts, commands or tool input.</li>
+				<li>Only your click can produce an <b>Allow</b>. No click, an error or a timeout leaves the decision to Claude.</li>
+				<li>Claude Code's own deny rules still apply, even if you click Allow.</li>
+				<li>The code is open under the MIT license, so you can read exactly what it does.</li>
+			</ul>
+		</section>
+
+		<section id="install">
+			<h2>Install</h2>
+			<p>You need macOS and <a href="https://code.claude.com">Claude Code</a>. Download the installer for your Mac from the <a href="https://github.com/kasunr89/meerkat/releases/latest">latest release</a>.</p>
+			<table>
+				<thead>
+					<tr><th>Your Mac</th><th>File</th></tr>
+				</thead>
+				<tbody>
+					<tr><td>Apple Silicon (M1 or later)</td><td><code>Meerkat-<i>version</i>-arm64.dmg</code></td></tr>
+					<tr><td>Intel</td><td><code>Meerkat-<i>version</i>.dmg</code></td></tr>
+				</tbody>
+			</table>
+			<p>Open the <code>.dmg</code> and drag Meerkat into Applications.</p>
+
+			<h3 class="sub">First launch</h3>
+			<p>This build is not signed or notarized yet, so macOS warns about an unidentified developer. Right-click <b>Meerkat</b> in Applications, choose <b>Open</b>, then confirm. If macOS still blocks it, run this in Terminal:</p>
+			<div class="code">
+				<code id="xattr">xattr -dr com.apple.quarantine /Applications/Meerkat.app</code>
+				<button type="button" data-copy="xattr">Copy</button>
+			</div>
+		</section>
+
+		<section id="limits">
+			<h2>Good to know</h2>
+			<ul class="plain">
+				<li>macOS only, and Claude Code only. Claude Code on the web is not covered.</li>
+				<li>Multiple-choice questions and plan approvals are left to Claude.</li>
+				<li>No updates or start at login yet. Meerkat is early, and signing is still to do.</li>
+			</ul>
+		</section>
+	</main>
+
+	<footer>
+		<p>Meerkat is open source under the <a href="https://github.com/kasunr89/meerkat/blob/master/LICENSE">MIT license</a>.</p>
+		<p>
+			<a href="https://github.com/kasunr89/meerkat">GitHub</a> ·
+			<a href="https://github.com/kasunr89/meerkat/issues">Report an issue</a> ·
+			<a href="https://github.com/kasunr89/meerkat/blob/master/SECURITY.md">Security</a>
+		</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
